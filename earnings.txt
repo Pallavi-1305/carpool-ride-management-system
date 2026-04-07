@@ -1,0 +1,4 @@
+SUV 1430
+Swift 4110
+Sedan 0
+Auto 0
